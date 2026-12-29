@@ -23,7 +23,7 @@ repository               : "jcreamer15/jcreamer15.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "john-creamer.jpg"
   name             : "John Creamer"
   pronouns         : # example: "she/her"  
   bio              : "Supplemental Poverty Measure Team Lead"

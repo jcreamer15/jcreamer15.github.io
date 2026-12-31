@@ -9,7 +9,7 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "John Creamer Personal Website"
+title                    : "John Creamer, PhD"
 title_separator          : "-"
 name                     : &name "John Creamer"
 description              : &description "John Creamer's personal website"   # Update this with a general description of your site, this is the default if not overridden by a page
@@ -66,7 +66,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : "https://www.linkedin.com/in/jfcreamer91/"
+  linkedin         : "jfcreamer91"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username

@@ -6,7 +6,7 @@ permalink: /publication/2019-early-child-development-honduras
 excerpt: 'We explore the effects of a randomly assigned conditional cash transfer in Honduras (Bono 10,000) on early childhood cognitive development, finding significant impacts driven by health conditions.'
 date: 2019-04-01
 venue: 'Economia, 19(2)'
-paperurl: 'https://docs.iza.org/dp12109.pdf'
+paperurl: 'https://ideas.repec.org/p/iza/izadps/dp12109.html'
 citation: 'Lopez-Boo, Florencia and John Creamer. (2019). &quot;Early Child Development in a large cash transfer: Exploring Sibling Effects in a Honduran Experiment.&quot; <i>Economía</i>, 19(2), 169–196.'
 ---
 

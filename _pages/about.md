@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am an economist and the **Supplemental Poverty Measure (SPM) Team Lead** in the Poverty Statistics Branch (SEHSD) at the U.S. Census Bureau. My work focuses on how we measure poverty and economic well-being—improving existing federal statistics and developing new measures like the Health Inclusive Poverty Measure (HIPM).
+I am an economist and the **Supplemental Poverty Measure (SPM) Team Lead** in the Social, Economic, and Housing Statistics Division (SEHSD) at the U.S. Census Bureau. My work focuses on how we measure poverty and economic well-being—improving existing federal statistics and developing new measures like the Health Inclusive Poverty Measure (HIPM).
 
 ### Research Focus
 * **Poverty & Income Measurement**: Supplemental Poverty Measure (SPM), Health Inclusive Poverty Measure (HIPM), and post-tax/transfer income definitions

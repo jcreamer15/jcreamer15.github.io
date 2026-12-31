@@ -14,11 +14,11 @@ var $hlinks = $('#site-nav .hidden-links');
 var breaks = [];
 
 function updateNav() {
+  if ($btn.length > 0 && $hlinks.length > 0) {
+    var availableSpace = $btn.hasClass('hidden') ? $nav.width() : $nav.width() - $btn.width() - 30;
 
-  var availableSpace = $btn.hasClass('hidden') ? $nav.width() : $nav.width() - $btn.width() - 30;
-
-  // The visible list is overflowing the nav
-  if ($vlinks.width() > availableSpace) {
+    // The visible list is overflowing the nav
+    if ($vlinks.width() > availableSpace) {
 
     while ($vlinks.width() > availableSpace && $vlinks.children("*:not(.persist)").length > 0) {
       // Record the width of the list
@@ -55,8 +55,9 @@ function updateNav() {
     }
   }
 
-  // Keep counter updated
-  $btn.attr("count", breaks.length);
+    // Keep counter updated
+    $btn.attr("count", breaks.length);
+  }
 
   // update masthead height and the body/sidebar top padding
   var mastheadHeight = $('.masthead').height();
